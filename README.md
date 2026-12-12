@@ -37,7 +37,7 @@
 - **2025** · Data Analyst (POEC) — M2i Formation, Lyon *(Python, SQL, Power BI)*
 - **2019–2022** · MSc in Blockchain & Digital Currency — University of Nicosia
 - **2005** · Master 2 Business Administration, Research track (Audit, Accounting & Control) — IAE Nice
-- **2002** · Master in Management (ESC) — SKEMA Business School *(Information Systems & Market Finance)*
+- **2002** · Master in Management — ESC SKEMA Business School *(Information Systems & Market Finance)*
 
 ## 📬 Contact
 
